@@ -82,9 +82,6 @@ export const talksByYear: TalkYear[] = [
         place: "online, EN",
         href: "https://www.dlubal.com/en/support-and-learning/learning/webinars/003801",
         title: "From Code to Calculation: Wind Loads & Steel Joints with Python",
-        links: [
-          { label: "Recording", href: "https://www.youtube.com/watch?v=25WXNEAtEwA" },
-        ],
       },
       {
         date: "12 May 2026",
