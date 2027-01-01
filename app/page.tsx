@@ -454,7 +454,9 @@ export default function Home() {
             </p>
             <div className="mt-8 grid gap-3 sm:max-w-xl">
               {[
-                ["Best way to reach me", "Message me on LinkedIn", LINKEDIN],
+                ["Email", "hello@jaroslavbroz.com", "mailto:hello@jaroslavbroz.com"],
+                ["Speaking invitations", "speaking@jaroslavbroz.com", "mailto:speaking@jaroslavbroz.com"],
+                ["Also on LinkedIn", "Message me on LinkedIn", LINKEDIN],
                 ["Code", "github.com/jarabroz", GITHUB],
                 ["More links", "linktr.ee/jara.broz", LINKTREE],
               ].map(([k, v, href]) => (
