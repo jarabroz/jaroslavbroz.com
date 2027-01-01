@@ -1,0 +1,26 @@
+# Jaroslav Brož
+
+> Head of Technology at Dlubal Software (Prague). Almost 20 years between structural engineering and software, now making AI trustworthy enough for engineering. Focus: AI assistants and MCP for RFEM 6, the Dlubal API, Dlubal CALC and BIM interfaces.
+
+Jaroslav Brož (Ing. Jaroslav Brož, Ph.D.) leads technology at Dlubal Software, the maker of RFEM, RSTAB and RWIND. He speaks at conferences and webinars in English, Czech and German. Dlubal Software won Innovation of the Year 2024 (Mia) and was runner-up for AI Implementation of the Year 2026 (Dlubal CALC) at the Construction Computing Awards.
+
+## Pages
+
+- [Home (English)](https://jaroslavbroz.com/): about, areas of practice, Dlubal, awards, AI in engineering, tech stack, talks and appearances, newsletter, career, contact
+- [Domů (česky)](https://jaroslavbroz.com/cs/)
+- [Startseite (Deutsch)](https://jaroslavbroz.com/de/)
+- [Speaker kit](https://jaroslavbroz.com/speaker-kit/): short and full bio, photo, talk topics and booking details ([cs](https://jaroslavbroz.com/cs/speaker-kit/), [de](https://jaroslavbroz.com/de/speaker-kit/))
+- [Insights](https://jaroslavbroz.com/insights/): articles on trustworthy AI for engineering, RFEM 6 APIs, MCP and automating structural workflows
+- [RSS feed](https://jaroslavbroz.com/feed.xml)
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/jaroslav-broz)
+- [GitHub](https://github.com/jarabroz)
+- [The Brož Code newsletter](https://www.linkedin.com/newsletters/the-bro%C5%BE-code-7425515013760598016/)
+- [More links](https://linktr.ee/jara.broz)
+
+## Contact
+
+- General: hello@jaroslavbroz.com
+- Speaking invitations: speaking@jaroslavbroz.com

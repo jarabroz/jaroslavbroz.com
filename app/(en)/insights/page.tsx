@@ -1,17 +1,20 @@
 import type { Metadata } from "next";
-import { SiteHeader } from "../components/SiteHeader";
-import { SiteFooter } from "../components/SiteFooter";
-import { InsightsList, type CardPost } from "../components/InsightsList";
+import { SiteHeader } from "@/app/components/SiteHeader";
+import { SiteFooter } from "@/app/components/SiteFooter";
+import { InsightsList, type CardPost } from "@/app/components/InsightsList";
 import { formatDate, getPosts, postHref } from "@/lib/insights";
 
 const NEWSLETTER = "https://www.linkedin.com/newsletters/the-bro%C5%BE-code-7425515013760598016/";
 const LINKEDIN = "https://www.linkedin.com/in/jaroslav-broz";
 
 export const metadata: Metadata = {
-  title: "Insights | Jaroslav Broz",
+  title: "Insights | Jaroslav Brož",
   description:
     "Writing on trustworthy AI for engineering, RFEM 6 APIs, MCP and automating structural workflows.",
-  alternates: { types: { "application/rss+xml": "/feed.xml" } },
+  alternates: {
+    canonical: "/insights/",
+    types: { "application/rss+xml": "/feed.xml" },
+  },
 };
 
 export default function InsightsPage() {

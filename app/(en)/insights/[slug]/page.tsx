@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { SiteHeader } from "../../components/SiteHeader";
-import { SiteFooter } from "../../components/SiteFooter";
+import { SiteHeader } from "@/app/components/SiteHeader";
+import { SiteFooter } from "@/app/components/SiteFooter";
 import { formatDate, getPost, getPosts, renderMarkdown } from "@/lib/insights";
 
 export const dynamicParams = false;
@@ -21,8 +21,9 @@ export async function generateMetadata({
   const post = getPost(slug);
   if (!post) return {};
   return {
-    title: `${post.title} | Jaroslav Broz`,
+    title: `${post.title} | Jaroslav Brož`,
     description: post.summary,
+    alternates: { canonical: `/insights/${post.slug}/` },
     openGraph: {
       title: post.title,
       description: post.summary,
@@ -54,7 +55,7 @@ export default async function PostPage({ params }: PageProps<"/insights/[slug]">
               {post.title}
             </h1>
             <p className="mt-5 text-sm text-muted">
-              Jaroslav Broz · {formatDate(post.date)}
+              Jaroslav Brož · {formatDate(post.date)}
               {post.minutes ? ` · ${post.minutes} min read` : ""}
             </p>
             <div

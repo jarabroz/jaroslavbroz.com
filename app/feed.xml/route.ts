@@ -25,7 +25,7 @@ export function GET() {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>Jaroslav Broz: Insights</title>
+    <title>Jaroslav Brož: Insights</title>
     <link>${SITE}/insights/</link>
     <description>Writing on trustworthy AI for engineering, APIs, MCP and automating structural workflows.</description>
 ${items}
