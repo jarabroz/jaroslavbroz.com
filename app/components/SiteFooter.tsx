@@ -9,6 +9,7 @@ export function SiteFooter({ locale = "en" }: { locale?: Locale }) {
       <a href={`${homeOf(locale)}speaker-kit/`} className="hover:text-foreground">
         {t.kit.eyebrow}
       </a>
+      <p className="mt-2 text-xs">{t.privacy}</p>
     </footer>
   );
 }

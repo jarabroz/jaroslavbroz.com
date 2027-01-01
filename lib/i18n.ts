@@ -284,6 +284,7 @@ const en = {
     },
   },
   footer: "Views are my own.",
+  privacy: "Privacy-friendly analytics, no cookies.",
   kit: {
     metaTitle: "Speaker kit | Jaroslav Brož",
     metaDescription:
@@ -548,6 +549,7 @@ const cs: Dict = {
     },
   },
   footer: "Názory jsou moje vlastní.",
+  privacy: "Analytika šetrná k soukromí, žádné cookies.",
   kit: {
     metaTitle: "Balíček pro pořadatele | Jaroslav Brož",
     metaDescription:
@@ -811,6 +813,7 @@ const de: Dict = {
     },
   },
   footer: "Die Meinungen sind meine eigenen.",
+  privacy: "Datenschutzfreundliche Analyse, keine Cookies.",
   kit: {
     metaTitle: "Speaker-Kit | Jaroslav Brož",
     metaDescription:

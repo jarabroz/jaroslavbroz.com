@@ -24,7 +24,15 @@ export function RootShell({
       lang={lang}
       className={`${sans.variable} ${mono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {children}
+        {/* Cloudflare Web Analytics: cookieless, no cross-site tracking */}
+        <script
+          defer
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon='{"token": "4ddb858fbd59431282784a16b78ab430"}'
+        />
+      </body>
     </html>
   );
 }
