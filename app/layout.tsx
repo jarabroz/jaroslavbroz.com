@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Manrope, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -15,6 +15,10 @@ const mono = JetBrains_Mono({
 const title = "Jaroslav Broz | Head of Technology, AI for Structural Engineering";
 const description =
   "Head of Technology at Dlubal Software. Almost 20 years between structural engineering and software, now making AI trustworthy enough for engineering.";
+
+export const viewport: Viewport = {
+  themeColor: "#060b17",
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://jaroslavbroz.com"),
