@@ -132,7 +132,7 @@ export const talksByYear: TalkYear[] = [
     year: 2025,
     talks: [
       {
-        date: "Nov 2025",
+        date: "11 Nov 2025",
         kind: "Conference",
         event: "Dlubal Community Day Praha 2025",
         href: "https://www.ckait.cz/dlubal-community-day-praha-2025",
