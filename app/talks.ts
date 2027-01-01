@@ -202,7 +202,7 @@ export const talksByYear: TalkYear[] = [
         kind: "Conference",
         event: "CADfórum 2023",
         place: "Zámek Valeč",
-        href: "https://www.cadforum.cz/forum-archive/forum-posts/posledni-den-pro-registraci-na-cadforum-2023-34649.html",
+        href: "https://konference.cadforum.cz/",
         title:
           "REVIT & DLUBAL RFEM 6: Propojení konstrukčního modelování a statické analýzy",
         links: [

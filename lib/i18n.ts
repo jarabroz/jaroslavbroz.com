@@ -112,7 +112,7 @@ const en = {
   stats: [
     ["20 yrs", "between engineering and software"],
     ["2024", "Innovation of the Year, AI integration"],
-    ["3K+", "followers on LinkedIn"],
+    ["18", "talks and appearances since 2022"],
     ["PhD", "structural mechanics, ČVUT"],
   ] as [string, string][],
   about: {
@@ -367,7 +367,7 @@ const cs: Dict = {
   stats: [
     ["20 let", "mezi statikou a softwarem"],
     ["2024", "Inovace roku, integrace AI"],
-    ["3K+", "sledujících na LinkedInu"],
+    ["18", "vystoupení od roku 2022"],
     ["PhD", "stavební mechanika, ČVUT"],
   ],
   about: {
@@ -630,7 +630,7 @@ const de: Dict = {
   stats: [
     ["20 Jahre", "zwischen Ingenieurwesen und Software"],
     ["2024", "Innovation of the Year, KI-Integration"],
-    ["3K+", "Follower auf LinkedIn"],
+    ["18", "Vorträge und Auftritte seit 2022"],
     ["PhD", "Baumechanik, ČVUT"],
   ],
   about: {

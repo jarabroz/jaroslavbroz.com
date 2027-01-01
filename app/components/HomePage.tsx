@@ -442,7 +442,7 @@ export function HomePage({ locale }: { locale: Locale }) {
                       <div className="min-w-0">
                         <p className="font-semibold leading-snug">{tk.title}</p>
                         <p className="mt-1 text-sm text-muted">
-                          <a href={tk.href} className="text-foreground hover:text-accent">
+                          <a href={tk.href} className="text-foreground underline decoration-border underline-offset-4 hover:text-accent hover:decoration-accent">
                             {tk.event}
                           </a>
                           {tk.place && <span>, {localizePlace(tk.place, locale)}</span>}
