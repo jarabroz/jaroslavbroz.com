@@ -21,6 +21,37 @@ export const talksByYear: TalkYear[] = [
     year: 2026,
     talks: [
       {
+        date: "10 Dec 2026",
+        kind: "Webinar",
+        event: "Dlubal webinar",
+        place: "online, CZ",
+        href: "https://www.dlubal.com/cs/podpora-a-skoleni/skoleni/webinare/003954",
+        title: "Z výkresu PDF do RFEM 6: Statika ocelové haly s pomocí AI",
+      },
+      {
+        date: "12 Nov 2026",
+        kind: "Conference",
+        event: "Dlubal Community Days 2026",
+        place: "Brno",
+        href: "https://www.dlubal.com/cs/community-days-2026/czechia-brno",
+        title: "Vize: Dlubal CALC – AI prostředí pro analýzu a navrhování konstrukcí",
+      },
+      {
+        date: "5 Nov 2026",
+        kind: "Conference",
+        event: "KONSTRUKCE 2026",
+        place: "Prague, ČAOK",
+        href: "https://www.dlubal.com/en/news-and-events/news/current-news/044680",
+        title:
+          "Statika v dialogu s AI: Od klimatických zatížení k výpočetnímu modelu",
+        links: [
+          {
+            label: "Dlubal news",
+            href: "https://www.dlubal.com/en/news-and-events/news/current-news/044680",
+          },
+        ],
+      },
+      {
         date: "15 Oct 2026",
         kind: "Conference",
         event: "12th Národná BIM konferencia",

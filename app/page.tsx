@@ -336,7 +336,7 @@ export default function Home() {
           id="speaking"
           eyebrow="Speaking"
           title="Talks and appearances"
-          intro="Fifteen appearances since 2022: nine conference talks, five webinars and one podcast. Invite me to your conference, university or meetup."
+          intro="Eighteen appearances since 2022: eleven conference talks, six webinars and one podcast. Invite me to your conference, university or meetup."
         >
           <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
             Topics I speak about
