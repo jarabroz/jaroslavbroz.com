@@ -154,7 +154,7 @@ const en = {
     items: [
       ["External solutions", "Products for engineers beyond the desktop programs: Dlubal CALC, Dlubal Academy and Dlubal GEO.", undefined],
       ["Web applications", "Web applications for engineers, including the Geo-Zone Tool: an interactive map of snow, wind, earthquake and tornado load zones by location, based on international building standards.", "https://geo-zone-tool.dlubal.com/en"],
-      ["AI and proofs of concept", "Dlubal CALC and MCP servers that connect AI assistants to RFEM 6, grounded in standards and verified knowledge. Plus fast proofs of concept that test new ideas with real engineers.", undefined],
+      ["AI and proofs of concept", "Dlubal CALC and MCP servers that connect AI assistants to RFEM 6, grounded in standards and verified knowledge. Plus fast proofs of concept that test new ideas with real engineers.", "https://calc.dlubal.com"],
       ["Internal development", "Oversight of the teams focused on internal development: the platform, infrastructure and tooling behind the products.", undefined],
     ] as [string, string, string?][],
   },
@@ -409,7 +409,7 @@ const cs: Dict = {
     items: [
       ["Externí řešení", "Produkty pro inženýry nad rámec desktopových programů: Dlubal CALC, Dlubal Academy a Dlubal GEO.", undefined],
       ["Webové aplikace", "Webové aplikace pro inženýry, včetně Geo-Zone Tool: interaktivní mapy zatížení sněhem, větrem, zemětřesením a tornády podle lokality, podle mezinárodních norem.", "https://geo-zone-tool.dlubal.com/en"],
-      ["AI a proof of concept", "Dlubal CALC a servery MCP, které propojují AI asistenty s RFEM 6, ukotvené v normách a ověřených znalostech. Plus rychlé proof of concept, které ověřují nové nápady s reálnými inženýry.", undefined],
+      ["AI a proof of concept", "Dlubal CALC a servery MCP, které propojují AI asistenty s RFEM 6, ukotvené v normách a ověřených znalostech. Plus rychlé proof of concept, které ověřují nové nápady s reálnými inženýry.", "https://calc.dlubal.com"],
       ["Interní vývoj", "Dohled nad týmy zaměřenými na interní vývoj: platforma, infrastruktura a nástroje, na kterých produkty stojí.", undefined],
     ],
   },
@@ -671,7 +671,7 @@ const de: Dict = {
     items: [
       ["Externe Lösungen", "Produkte für Ingenieure jenseits der Desktop-Programme: Dlubal CALC, Dlubal Academy und Dlubal GEO.", undefined],
       ["Webanwendungen", "Webanwendungen für Ingenieure, darunter das Geo-Zone Tool: eine interaktive Karte der Schnee-, Wind-, Erdbeben- und Tornado-Lastzonen nach Standort, basierend auf internationalen Normen.", "https://geo-zone-tool.dlubal.com/en"],
-      ["KI und Proofs of Concept", "Dlubal CALC und MCP-Server, die KI-Assistenten mit RFEM 6 verbinden, gestützt auf Normen und verifiziertes Wissen. Dazu schnelle Proofs of Concept, die neue Ideen mit echten Ingenieuren testen.", undefined],
+      ["KI und Proofs of Concept", "Dlubal CALC und MCP-Server, die KI-Assistenten mit RFEM 6 verbinden, gestützt auf Normen und verifiziertes Wissen. Dazu schnelle Proofs of Concept, die neue Ideen mit echten Ingenieuren testen.", "https://calc.dlubal.com"],
       ["Interne Entwicklung", "Verantwortung für die Teams mit Fokus auf interne Entwicklung: die Plattform, Infrastruktur und Werkzeuge hinter den Produkten.", undefined],
     ],
   },

@@ -309,7 +309,7 @@ export function HomePage({ locale }: { locale: Locale }) {
                     href={href}
                     className="mt-3 inline-block text-sm text-accent hover:underline"
                   >
-                    geo-zone-tool.dlubal.com →
+                    {href.replace(/^https?:\/\//, "").replace(/\/(en)?$/, "")} →
                   </a>
                 )}
               </div>
