@@ -2,6 +2,12 @@ import { SiteHeader } from "./SiteHeader";
 import { SiteFooter } from "./SiteFooter";
 import { LINKEDIN, dict, homeOf, type Locale } from "@/lib/i18n";
 
+const pdfLabel: Record<Locale, string> = {
+  en: "Download the one-page PDF",
+  cs: "Stáhnout jednostránkové PDF",
+  de: "Einseiter als PDF herunterladen",
+};
+
 export function SpeakerKit({ locale }: { locale: Locale }) {
   const t = dict[locale].kit;
   const home = homeOf(locale);
@@ -40,6 +46,13 @@ export function SpeakerKit({ locale }: { locale: Locale }) {
               </a>
               <span className="text-muted">{t.photoNote}</span>
             </div>
+            <a
+              href={`/speaker-kit-${locale}.pdf`}
+              download
+              className="glass mt-5 inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold hover:border-accent"
+            >
+              {pdfLabel[locale]}
+            </a>
           </div>
         </div>
 

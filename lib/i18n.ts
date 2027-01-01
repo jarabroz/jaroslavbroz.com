@@ -61,6 +61,7 @@ export function subpageMetadata(
   p: string,
   title: string,
   description: string,
+  image = "/og.png",
 ): Metadata {
   return {
     title,
@@ -73,9 +74,9 @@ export function subpageMetadata(
       siteName: "Jaroslav Brož",
       type: "website",
       locale: ogLocale[l],
-      images: [{ url: "/og.png", width: 1200, height: 630 }],
+      images: [{ url: image, width: 1200, height: 630 }],
     },
-    twitter: { card: "summary_large_image", title, description, images: ["/og.png"] },
+    twitter: { card: "summary_large_image", title, description, images: [image] },
   };
 }
 

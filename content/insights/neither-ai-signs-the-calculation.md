@@ -4,7 +4,7 @@ date: 2027-01-01
 category: "AI in engineering"
 summary: "Two AI tools modelled the same 60 × 72 m steel hall and the results matched. Why that is encouraging, and why it proves less than it seems."
 ---
-In November we gave two AI tools the same job: turn three drawing sheets and a written brief into a calculated RFEM 6 model of a 60 × 72 m steel production hall. Thirteen trusses, a 20 t crane runway, an office mezzanine, more than 1,300 members. One run used Dlubal CALC. The other used Claude Code with the Dlubal MCP server. The [full write-up is on LinkedIn](https://www.linkedin.com/pulse/two-ai-paths-one-steel-hall-jaroslav-broz-kcbie/).
+In November we gave two AI tools the same job: turn three drawing sheets and a written brief into a calculated RFEM 6 model of a 60 × 72 m steel production hall. Thirteen trusses, a 20 t crane runway, an office mezzanine, more than 1,300 members. One run used Dlubal CALC. The other used Claude Code with the Dlubal MCP server. The [full write-up is here](/insights/two-ai-paths-one-steel-hall/).
 
 Both runs ended with the same structure and the same numbers. The load totals of all seven load cases and every key result matched to within rounding.
 
@@ -22,11 +22,11 @@ The most valuable moment of the whole test was not the matching result. It came 
 
 ## Where the engineer stays
 
-I keep coming back to four rules when I work with AI on engineering models:
+The full write-up ends with four rules for working with AI, and they are the part I would keep even if the tools change:
 
-- **Inputs.** State the assumptions and review them before anything is built.
-- **Origin of numbers.** Every value should trace back to a drawing, a table or a calculation, and the tool should show which.
-- **Independent check.** A second path, a hand check or a colleague. In this test the second path was another AI, which is a start, not a substitute.
-- **Design codes.** The standard is applied and interpreted by the engineer.
+- **Inputs.** Missing data is requested, never invented.
+- **Origin.** Know which numbers were computed.
+- **Independent check.** Equilibrium, an estimate or a second program. In this test the second program was another AI, which is a start, not a substitute.
+- **Codes.** The exact clause, edition and National Annex.
 
 Neither AI signs the calculation. The engineer does. What the tools can do is make that signature easier to give honestly: by showing their derivations, by asking before they write into a model, and by surfacing the conflicts in the inputs before the numbers exist.

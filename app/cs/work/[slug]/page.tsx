@@ -25,6 +25,7 @@ export async function generateMetadata({
     `work/${slug}/`,
     `${c.name} | ${caseUi[LOCALE].eyebrow} | Jaroslav Brož`,
     caseUi[LOCALE].metaDescription(c),
+    `/share/case-${LOCALE}-${slug}.png`,
   );
 }
 

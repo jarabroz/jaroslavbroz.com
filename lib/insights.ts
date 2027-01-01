@@ -14,6 +14,8 @@ export type Post = {
   featured: boolean;
   /** Set for articles published elsewhere (e.g. LinkedIn): the card links out. */
   external?: string;
+  /** Set for native copies of articles first published elsewhere (e.g. LinkedIn). */
+  source?: string;
   /** Markdown body, empty for external posts. */
   body: string;
 };
@@ -51,6 +53,7 @@ export function getPosts(): Post[] {
         minutes,
         featured: data.featured === true,
         external: data.external ? String(data.external) : undefined,
+        source: data.source ? String(data.source) : undefined,
         body,
       };
       return { post, draft: data.draft === true };
