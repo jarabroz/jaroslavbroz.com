@@ -1,4 +1,5 @@
 import { talksByYear } from "../talks";
+import { cases, caseUi } from "@/lib/cases";
 import { SiteHeader } from "./SiteHeader";
 import { SiteFooter } from "./SiteFooter";
 import { formatDate, getPosts, postHref } from "@/lib/insights";
@@ -12,8 +13,19 @@ import {
   formatTalkDate,
   homeOf,
   localizePlace,
+  pathOf,
   type Locale,
 } from "@/lib/i18n";
+
+const allTalks = talksByYear.flatMap((y) => y.talks);
+const recordings = allTalks.flatMap((tk) => {
+  const yt = tk.links?.find((l) => l.href.includes("youtube.com/watch?v="));
+  const id = yt?.href.split("v=")[1];
+  return id ? [{ tk, id }] : [];
+});
+const podcast = allTalks.find(
+  (tk) => tk.kind === "Podcast" && tk.href.includes("spotify.com"),
+);
 
 const stackGroups = [
   {
@@ -315,6 +327,22 @@ export function HomePage({ locale }: { locale: Locale }) {
               </div>
             ))}
           </div>
+          <p className="mt-12 font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
+            {caseUi[locale].homeEyebrow}
+          </p>
+          <div className="mt-4 grid gap-4 sm:grid-cols-3">
+            {cases[locale].map((c) => (
+              <a
+                key={c.slug}
+                href={pathOf(locale, `work/${c.slug}/`)}
+                className="glass flex flex-col rounded-2xl p-6 transition-colors hover:border-accent"
+              >
+                <h3 className="font-semibold">{c.name}</h3>
+                <p className="mt-2 flex-1 text-sm text-muted">{c.tagline}</p>
+                <span className="mt-4 text-sm text-accent">{caseUi[locale].read}</span>
+              </a>
+            ))}
+          </div>
         </Section>
 
         <Section
@@ -418,6 +446,65 @@ export function HomePage({ locale }: { locale: Locale }) {
           >
             {t.speaking.kit}
           </a>
+
+          <div className="mt-14">
+            <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
+              {caseUi[locale].watch.eyebrow}
+            </p>
+            <h3 className="mt-2 text-2xl font-semibold tracking-tight">
+              {caseUi[locale].watch.title}
+            </h3>
+            <p className="mt-2 max-w-2xl text-sm text-muted">
+              {caseUi[locale].watch.intro}
+            </p>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {recordings.map(({ tk, id }) => (
+                <a
+                  key={id}
+                  href={`https://www.youtube.com/watch?v=${id}`}
+                  className="glass group flex flex-col overflow-hidden rounded-2xl transition-colors hover:border-accent"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={`/thumbs/${id}.jpg`}
+                    alt=""
+                    width={640}
+                    height={360}
+                    loading="lazy"
+                    className="aspect-video w-full object-cover"
+                  />
+                  <div className="flex flex-1 flex-col p-4">
+                    <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
+                      {formatTalkDate(tk.date, locale)}
+                    </p>
+                    <p className="mt-2 text-sm font-medium leading-snug">{tk.title}</p>
+                    <p className="mt-auto pt-3 text-sm text-accent group-hover:underline">
+                      ▶ {caseUi[locale].watch.watch}
+                    </p>
+                  </div>
+                </a>
+              ))}
+              {podcast && (
+                <a
+                  href={podcast.href}
+                  className="glass group flex flex-col justify-between rounded-2xl p-5 transition-colors hover:border-accent"
+                >
+                  <div>
+                    <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
+                      {caseUi[locale].watch.podcast} · {formatTalkDate(podcast.date, locale)}
+                    </p>
+                    <p className="mt-2 text-sm font-medium leading-snug">{podcast.title}</p>
+                    <p className="mt-2 text-sm text-muted">
+                      {caseUi[locale].watch.podcastText}
+                    </p>
+                  </div>
+                  <p className="mt-4 text-sm text-accent group-hover:underline">
+                    ♪ {caseUi[locale].watch.listen}
+                  </p>
+                </a>
+              )}
+            </div>
+          </div>
 
           <div className="mt-14 space-y-12">
             {talksByYear.map(({ year, talks: yearTalks }) => (
