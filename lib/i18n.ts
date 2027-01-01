@@ -149,15 +149,14 @@ const en = {
   },
   dlubal: {
     eyebrow: "Dlubal Software",
-    title: "Leading technology behind RFEM, RSTAB and RWIND",
-    intro:
-      "Since 2021 at Dlubal, building the developer platform and now leading technology and R&D.",
+    title: "Leading technology behind web, AI and external solutions at Dlubal",
+    intro: "Since 2021 at Dlubal, first building the developer platform, now Head of Technology. I lead the team behind our external solutions and oversee the teams focused on internal development.",
     items: [
-      ["Technology and R&D", "Strategy, infrastructure and the AI features that ship in RFEM 6."],
-      ["Developer Platform", "WebService API, Dev Docs for Python, C# and JavaScript, cloud calculation."],
-      ["Integrations", "Grasshopper link, BIM interfaces and partnerships with universities such as ČVUT."],
-      ["Self-hosted AI Infrastructure", "Vector search, knowledge graphs and CI/CD at scale."],
-    ] as [string, string][],
+      ["External solutions", "Products for engineers beyond the desktop programs: Dlubal CALC, Dlubal Academy and Dlubal GEO.", undefined],
+      ["Web applications", "Web applications for engineers, including the Geo-Zone Tool: an interactive map of snow, wind, earthquake and tornado load zones by location, based on international building standards.", "https://geo-zone-tool.dlubal.com/en"],
+      ["AI and proofs of concept", "Dlubal CALC and MCP servers that connect AI assistants to RFEM 6, grounded in standards and verified knowledge. Plus fast proofs of concept that test new ideas with real engineers.", undefined],
+      ["Internal development", "Oversight of the teams focused on internal development: the platform, infrastructure and tooling behind the products.", undefined],
+    ] as [string, string, string?][],
   },
   awards: {
     eyebrow: "Recognition",
@@ -249,7 +248,7 @@ const en = {
         years: "2024 – now",
         role: "Head of Technology",
         org: "Dlubal Software",
-        text: "Leading technology and R&D, from infrastructure to the AI features that ship in RFEM 6. Led the team behind Innovation of the Year 2024 for AI integration in structural software.",
+        text: "Leading the team behind our external solutions, such as Dlubal CALC, Dlubal Academy and Dlubal GEO, and overseeing the teams focused on internal development. Led the team behind Innovation of the Year 2024 for AI integration in structural software.",
       },
       {
         years: "2021 – 2024",
@@ -298,7 +297,7 @@ const en = {
       "Jaroslav Brož is Head of Technology at Dlubal Software, the maker of RFEM, RSTAB and RWIND. After almost 20 years between structural engineering and software, he works on making AI trustworthy enough for engineering: assistants and MCP integrations for RFEM 6, verified knowledge systems and developer APIs.",
     longBio: "Full bio",
     longBioText: [
-      "Jaroslav Brož (Ing. Jaroslav Brož, Ph.D.) is Head of Technology at Dlubal Software, where he leads technology and R&D, from infrastructure to the AI features that ship in RFEM 6. His team's AI work received the Innovation of the Year award at the Construction Computing Awards 2024, and Dlubal CALC was runner-up for AI Implementation of the Year in 2026.",
+      "Jaroslav Brož (Ing. Jaroslav Brož, Ph.D.) is Head of Technology at Dlubal Software, where he leads the team behind external solutions such as Dlubal CALC, Dlubal Academy and Dlubal GEO and oversees the teams focused on internal development. His team's AI work received the Innovation of the Year award at the Construction Computing Awards 2024, and Dlubal CALC was runner-up for AI Implementation of the Year in 2026.",
       "He studied structural mechanics at the Czech Technical University in Prague, taught and researched numerical methods there (MSc and PhD), and spent ten years at SCIA (Nemetschek Group) as software engineer, product manager and team leader of the API/SDK team. Since 2021 he has been at Dlubal, first building the developer platform (WebService API, Dev Docs, cloud calculation, Grasshopper link), now leading technology.",
       "He is still hands-on: prototyping, designing infrastructure and writing code. He writes The Brož Code newsletter and speaks at conferences, universities and webinars in English, Czech and German.",
     ],
@@ -405,14 +404,13 @@ const cs: Dict = {
   },
   dlubal: {
     eyebrow: "Dlubal Software",
-    title: "Vedu technologie za programy RFEM, RSTAB a RWIND",
-    intro:
-      "Od roku 2021 v Dlubalu: budoval jsem vývojářskou platformu a dnes vedu technologie a výzkum a vývoj.",
+    title: "Vedu technologie za webem, AI a externími řešeními v Dlubalu",
+    intro: "Od roku 2021 v Dlubalu: nejdřív jsem budoval vývojářskou platformu, dnes jsem Head of Technology. Vedu tým za našimi externími řešeními a dohlížím na týmy zaměřené na interní vývoj.",
     items: [
-      ["Technologie a R&D", "Strategie, infrastruktura a funkce AI, které se dostávají do RFEM 6."],
-      ["Vývojářská platforma", "WebService API, Dev Docs pro Python, C# a JavaScript, cloudový výpočet."],
-      ["Integrace", "Propojení s Grasshopperem, rozhraní BIM a spolupráce s univerzitami, například s ČVUT."],
-      ["Vlastní AI infrastruktura", "Vektorové vyhledávání, znalostní grafy a CI/CD ve velkém."],
+      ["Externí řešení", "Produkty pro inženýry nad rámec desktopových programů: Dlubal CALC, Dlubal Academy a Dlubal GEO.", undefined],
+      ["Webové aplikace", "Webové aplikace pro inženýry, včetně Geo-Zone Tool: interaktivní mapy zatížení sněhem, větrem, zemětřesením a tornády podle lokality, podle mezinárodních norem.", "https://geo-zone-tool.dlubal.com/en"],
+      ["AI a proof of concept", "Dlubal CALC a servery MCP, které propojují AI asistenty s RFEM 6, ukotvené v normách a ověřených znalostech. Plus rychlé proof of concept, které ověřují nové nápady s reálnými inženýry.", undefined],
+      ["Interní vývoj", "Dohled nad týmy zaměřenými na interní vývoj: platforma, infrastruktura a nástroje, na kterých produkty stojí.", undefined],
     ],
   },
   awards: {
@@ -514,7 +512,7 @@ const cs: Dict = {
         years: "2024 – dosud",
         role: "Head of Technology",
         org: "Dlubal Software",
-        text: "Vedu technologie a R&D, od infrastruktury po funkce AI, které se dostávají do RFEM 6. Vedl jsem tým za oceněním Inovace roku 2024 za integraci AI do statického softwaru.",
+        text: "Vedu tým za našimi externími řešeními, jako jsou Dlubal CALC, Dlubal Academy a Dlubal GEO, a dohlížím na týmy zaměřené na interní vývoj. Vedl jsem tým za oceněním Inovace roku 2024 za integraci AI do statického softwaru.",
       },
       {
         years: "2021 – 2024",
@@ -563,7 +561,7 @@ const cs: Dict = {
       "Jaroslav Brož je Head of Technology ve společnosti Dlubal Software, tvůrci programů RFEM, RSTAB a RWIND. Po téměř 20 letech mezi statikou a softwarem pracuje na tom, aby AI byla pro inženýrství dostatečně důvěryhodná: asistenti a integrace MCP pro RFEM 6, systémy ověřených znalostí a vývojářská API.",
     longBio: "Celé bio",
     longBioText: [
-      "Jaroslav Brož (Ing. Jaroslav Brož, Ph.D.) je Head of Technology ve společnosti Dlubal Software, kde vede technologie a R&D, od infrastruktury po funkce AI, které se dostávají do RFEM 6. Práce jeho týmu na AI získala cenu Inovace roku na Construction Computing Awards 2024 a Dlubal CALC obsadil v roce 2026 druhé místo v kategorii Implementace AI roku.",
+      "Jaroslav Brož (Ing. Jaroslav Brož, Ph.D.) je Head of Technology ve společnosti Dlubal Software, kde vede tým za externími řešeními, jako jsou Dlubal CALC, Dlubal Academy a Dlubal GEO, a dohlíží na týmy zaměřené na interní vývoj. Práce jeho týmu na AI získala cenu Inovace roku na Construction Computing Awards 2024 a Dlubal CALC obsadil v roce 2026 druhé místo v kategorii Implementace AI roku.",
       "Studoval stavební mechaniku na ČVUT v Praze, kde také učil a zkoumal numerické metody (Ing. a Ph.D.), a deset let působil ve SCIA (Nemetschek Group) jako softwarový inženýr, produktový manažer a vedoucí týmu API/SDK. Od roku 2021 je v Dlubalu, nejdřív budoval vývojářskou platformu (WebService API, Dev Docs, cloudový výpočet, propojení s Grasshopperem), dnes vede technologie.",
       "Stále se věnuje praktické práci: prototypuje, navrhuje infrastrukturu a píše kód. Píše newsletter The Brož Code a vystupuje na konferencích, univerzitách a webinářích v angličtině, češtině a němčině.",
     ],
@@ -668,14 +666,13 @@ const de: Dict = {
   },
   dlubal: {
     eyebrow: "Dlubal Software",
-    title: "Ich leite die Technologie hinter RFEM, RSTAB und RWIND",
-    intro:
-      "Seit 2021 bei Dlubal: zuerst Aufbau der Entwicklerplattform, jetzt Leitung von Technologie und Forschung und Entwicklung.",
+    title: "Ich leite die Technologie hinter Web, KI und externen Lösungen bei Dlubal",
+    intro: "Seit 2021 bei Dlubal: zuerst Aufbau der Entwicklerplattform, jetzt Head of Technology. Ich leite das Team hinter unseren externen Lösungen und verantworte die Teams mit Fokus auf interne Entwicklung.",
     items: [
-      ["Technologie und F&E", "Strategie, Infrastruktur und die KI-Funktionen, die in RFEM 6 ausgeliefert werden."],
-      ["Entwicklerplattform", "WebService-API, Dev Docs für Python, C# und JavaScript, Cloud-Berechnung."],
-      ["Integrationen", "Grasshopper-Anbindung, BIM-Schnittstellen und Partnerschaften mit Universitäten wie der ČVUT."],
-      ["Eigene KI-Infrastruktur", "Vektorsuche, Wissensgraphen und CI/CD im großen Maßstab."],
+      ["Externe Lösungen", "Produkte für Ingenieure jenseits der Desktop-Programme: Dlubal CALC, Dlubal Academy und Dlubal GEO.", undefined],
+      ["Webanwendungen", "Webanwendungen für Ingenieure, darunter das Geo-Zone Tool: eine interaktive Karte der Schnee-, Wind-, Erdbeben- und Tornado-Lastzonen nach Standort, basierend auf internationalen Normen.", "https://geo-zone-tool.dlubal.com/en"],
+      ["KI und Proofs of Concept", "Dlubal CALC und MCP-Server, die KI-Assistenten mit RFEM 6 verbinden, gestützt auf Normen und verifiziertes Wissen. Dazu schnelle Proofs of Concept, die neue Ideen mit echten Ingenieuren testen.", undefined],
+      ["Interne Entwicklung", "Verantwortung für die Teams mit Fokus auf interne Entwicklung: die Plattform, Infrastruktur und Werkzeuge hinter den Produkten.", undefined],
     ],
   },
   awards: {
@@ -778,7 +775,7 @@ const de: Dict = {
         years: "2024 – heute",
         role: "Head of Technology",
         org: "Dlubal Software",
-        text: "Leitung von Technologie und F&E, von der Infrastruktur bis zu den KI-Funktionen, die in RFEM 6 ausgeliefert werden. Leitete das Team hinter Innovation of the Year 2024 für KI-Integration in Tragwerkssoftware.",
+        text: "Leitung des Teams hinter unseren externen Lösungen wie Dlubal CALC, Dlubal Academy und Dlubal GEO sowie Verantwortung für die Teams mit Fokus auf interne Entwicklung. Leitete das Team hinter Innovation of the Year 2024 für KI-Integration in Tragwerkssoftware.",
       },
       {
         years: "2021 – 2024",
@@ -827,7 +824,7 @@ const de: Dict = {
       "Jaroslav Brož ist Head of Technology bei Dlubal Software, dem Hersteller von RFEM, RSTAB und RWIND. Nach fast 20 Jahren zwischen Tragwerksplanung und Software arbeitet er daran, KI vertrauenswürdig genug für das Ingenieurwesen zu machen: Assistenten und MCP-Integrationen für RFEM 6, Systeme für verifiziertes Wissen und Entwickler-APIs.",
     longBio: "Vollständige Bio",
     longBioText: [
-      "Jaroslav Brož (Ing. Jaroslav Brož, Ph.D.) ist Head of Technology bei Dlubal Software und leitet dort Technologie und F&E, von der Infrastruktur bis zu den KI-Funktionen, die in RFEM 6 ausgeliefert werden. Die KI-Arbeit seines Teams wurde bei den Construction Computing Awards 2024 mit Innovation of the Year ausgezeichnet, und Dlubal CALC belegte 2026 den zweiten Platz bei AI Implementation of the Year.",
+      "Jaroslav Brož (Ing. Jaroslav Brož, Ph.D.) ist Head of Technology bei Dlubal Software und leitet dort das Team hinter externen Lösungen wie Dlubal CALC, Dlubal Academy und Dlubal GEO und verantwortet die Teams mit Fokus auf interne Entwicklung. Die KI-Arbeit seines Teams wurde bei den Construction Computing Awards 2024 mit Innovation of the Year ausgezeichnet, und Dlubal CALC belegte 2026 den zweiten Platz bei AI Implementation of the Year.",
       "Er studierte Baumechanik an der Tschechischen Technischen Universität Prag, lehrte und forschte dort zu numerischen Methoden (MSc und PhD) und war zehn Jahre bei SCIA (Nemetschek Group) als Softwareentwickler, Produktmanager und Teamleiter des API/SDK-Teams tätig. Seit 2021 ist er bei Dlubal, zuerst im Aufbau der Entwicklerplattform (WebService-API, Dev Docs, Cloud-Berechnung, Grasshopper-Anbindung), jetzt in der Leitung der Technologie.",
       "Er arbeitet weiterhin praktisch: Prototypen, Infrastrukturentwurf und Code. Er schreibt den Newsletter The Brož Code und spricht auf Konferenzen, an Universitäten und in Webinaren auf Englisch, Tschechisch und Deutsch.",
     ],

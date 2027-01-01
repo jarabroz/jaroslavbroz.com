@@ -300,10 +300,18 @@ export function HomePage({ locale }: { locale: Locale }) {
           intro={t.dlubal.intro}
         >
           <div className="grid gap-4 sm:grid-cols-2">
-            {t.dlubal.items.map(([title, d]) => (
+            {t.dlubal.items.map(([title, d, href]) => (
               <div key={title} className="glass rounded-2xl p-6">
                 <h3 className="font-semibold">{title}</h3>
                 <p className="mt-2 text-sm text-muted">{d}</p>
+                {href && (
+                  <a
+                    href={href}
+                    className="mt-3 inline-block text-sm text-accent hover:underline"
+                  >
+                    geo-zone-tool.dlubal.com →
+                  </a>
+                )}
               </div>
             ))}
           </div>
